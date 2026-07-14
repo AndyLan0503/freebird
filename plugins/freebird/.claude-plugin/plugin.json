@@ -1,0 +1,8 @@
+{
+  "name": "freebird",
+  "description": "Contained, unattended agent runs.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Andy Lan"
+  }
+}

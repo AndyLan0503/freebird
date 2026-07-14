@@ -1,0 +1,13 @@
+{
+  "name": "freebird",
+  "owner": {
+    "name": "Andy Lan"
+  },
+  "plugins": [
+    {
+      "name": "freebird",
+      "source": "./plugins/freebird",
+      "description": "Run an AI agent unattended in a contained, prompt-bypassed session — a guard confines edits to the repo and blocks the network even with prompts off; local checkpoint commits, human-only push."
+    }
+  ]
+}
